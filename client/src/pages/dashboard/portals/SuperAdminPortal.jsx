@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Card, CardHeader, CardContent } from '../../../components/common/Card';
 import { Button } from '../../../components/common/Button';
@@ -78,14 +78,14 @@ export const SuperAdminPortal = ({ data = {}, onRefresh }) => {
   return (
     <div className="space-y-5 animate-in fade-in duration-150">
       {/* Top Banner with Subtle Light Golden Accent */}
-      <div className="bg-gradient-to-r from-white via-amber-50/30 to-white p-5 sm:p-6 rounded-xl text-zinc-900 border border-amber-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xs relative overflow-hidden">
-        <div className="absolute -top-12 -right-12 w-48 h-48 bg-amber-200/20 rounded-full blur-3xl pointer-events-none" />
+      <div className="bg-gradient-to-r from-white via-orange-50/30 to-white p-5 sm:p-6 rounded-xl text-zinc-900 border border-orange-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xs relative overflow-hidden">
+        <div className="absolute -top-12 -right-12 w-48 h-48 bg-orange-200/20 rounded-full blur-3xl pointer-events-none" />
         <div className="relative z-10">
           <div className="flex items-center gap-2">
-            <span className="text-[10px] bg-amber-100/90 text-amber-900 border border-amber-300/80 px-2 py-0.5 rounded-md font-mono font-bold flex items-center gap-1 shadow-2xs">
-              <Shield className="w-3 h-3 text-amber-600" /> SUPER ADMIN CONSOLE
+            <span className="text-[10px] bg-orange-100/90 text-orange-900 border border-orange-300/80 px-2 py-0.5 rounded-md font-mono font-bold flex items-center gap-1 shadow-2xs">
+              <Shield className="w-3 h-3 text-orange-600" /> SUPER ADMIN CONSOLE
             </span>
-            <span className="text-xs text-amber-800/80 font-medium">• Multi-Tenant Telemetry</span>
+            <span className="text-xs text-orange-800/80 font-medium">• Multi-Tenant Telemetry</span>
           </div>
           <h1 className="text-xl font-bold mt-1 tracking-tight text-zinc-950">
             Global Infrastructure & Governance Portal
@@ -95,10 +95,10 @@ export const SuperAdminPortal = ({ data = {}, onRefresh }) => {
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2 relative z-10">
-          <Button size="sm" variant="outline" onClick={onRefresh} icon={RefreshCw} className="border-amber-200/70 hover:bg-amber-50/50 hover:border-amber-300">
+          <Button size="sm" variant="outline" onClick={onRefresh} icon={RefreshCw} className="border-orange-200/70 hover:bg-orange-50/50 hover:border-orange-300">
             Refresh Telemetry
           </Button>
-          <Button size="sm" variant="outline" onClick={() => navigate('/activity-logs')} icon={FileText} className="border-amber-200/70 hover:bg-amber-50/50 hover:border-amber-300">
+          <Button size="sm" variant="outline" onClick={() => navigate('/activity-logs')} icon={FileText} className="border-orange-200/70 hover:bg-orange-50/50 hover:border-orange-300">
             Global Audit Logs
           </Button>
           <Button size="sm" variant="gold" onClick={() => navigate('/team')} icon={Users}>

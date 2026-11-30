@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import api from '../../services/api';
 import { Button } from '../../components/common/Button';
@@ -208,7 +208,7 @@ export const SubmissionTracker = () => {
                       submission.status === 'Approved' || submission.status === 'Published'
                         ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
                         : submission.status === 'Information Required'
-                        ? 'bg-amber-50 text-amber-700 border-amber-200'
+                        ? 'bg-orange-50 text-orange-700 border-orange-200'
                         : submission.status === 'Rejected'
                         ? 'bg-red-50 text-red-700 border-red-200'
                         : 'bg-blue-50 text-blue-700 border-blue-200'
@@ -252,7 +252,7 @@ export const SubmissionTracker = () => {
                             <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
                           )}
                           {status === 'current' && (
-                            <Clock className="w-3.5 h-3.5 text-amber-400 animate-pulse" />
+                            <Clock className="w-3.5 h-3.5 text-orange-400 animate-pulse" />
                           )}
                         </div>
                         <p
@@ -270,14 +270,14 @@ export const SubmissionTracker = () => {
 
               {/* Action Required Banner if status === Information Required */}
               {submission.status === 'Information Required' && (
-                <div className="p-4 bg-amber-50 border border-amber-200 rounded-xl flex items-start gap-3">
-                  <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
-                  <div className="text-xs text-amber-900 space-y-1">
+                <div className="p-4 bg-orange-50 border border-orange-200 rounded-xl flex items-start gap-3">
+                  <AlertTriangle className="w-5 h-5 text-orange-600 shrink-0 mt-0.5" />
+                  <div className="text-xs text-orange-900 space-y-1">
                     <p className="font-bold">Information Clarification Requested by Verification Desk</p>
-                    <p className="text-amber-800">
+                    <p className="text-orange-800">
                       {submission.verification?.notes || 'Please provide updated RERA registration documents or floor plan.'}
                     </p>
-                    <p className="text-[11px] text-amber-700">
+                    <p className="text-[11px] text-orange-700">
                       Sign in to your Partner/Owner portal to update submission details, or reply directly to our WhatsApp desk.
                     </p>
                   </div>

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import api from '../../services/api';
 import { Card, CardHeader, CardContent } from '../../components/common/Card';
 import { Button } from '../../components/common/Button';
@@ -101,10 +101,10 @@ export const AiAssistant = () => {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="border-b border-amber-200/60 pb-5">
+      <div className="border-b border-orange-200/60 pb-5">
         <div className="flex items-center gap-1.5 mb-1">
-          <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-amber-100/90 text-amber-900 border border-amber-300/80 inline-flex items-center gap-1 shadow-2xs">
-            <Sparkles className="w-3 h-3 text-amber-600" /> SEMANTIC KNOWLEDGE GROUNDING
+          <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-orange-100/90 text-orange-900 border border-orange-300/80 inline-flex items-center gap-1 shadow-2xs">
+            <Sparkles className="w-3 h-3 text-orange-600" /> SEMANTIC KNOWLEDGE GROUNDING
           </span>
         </div>
         <h1 className="text-2xl font-bold text-zinc-950 tracking-tight">AI Assistant & Knowledge Grounding</h1>

@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Card, CardHeader, CardContent } from '../../../components/common/Card';
 import { Button } from '../../../components/common/Button';
@@ -67,14 +67,14 @@ export const CompanyAdminPortal = ({ data = {}, onRefresh }) => {
   return (
     <div className="space-y-5 animate-in fade-in duration-150">
       {/* Top Banner & Quick Actions with Subtle Light Golden Accent */}
-      <div className="bg-gradient-to-r from-white via-amber-50/40 to-white p-5 sm:p-6 rounded-xl text-zinc-900 border border-amber-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xs relative overflow-hidden">
+      <div className="bg-gradient-to-r from-white via-orange-50/40 to-white p-5 sm:p-6 rounded-xl text-zinc-900 border border-orange-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xs relative overflow-hidden">
         {/* Soft Ambient Light Gold Glows */}
-        <div className="absolute -top-12 -right-12 w-48 h-48 bg-amber-200/25 rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute -bottom-12 -left-12 w-40 h-40 bg-amber-100/35 rounded-full blur-2xl pointer-events-none" />
+        <div className="absolute -top-12 -right-12 w-48 h-48 bg-orange-200/25 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute -bottom-12 -left-12 w-40 h-40 bg-orange-100/35 rounded-full blur-2xl pointer-events-none" />
         <div className="relative z-10">
           <div className="flex items-center gap-1.5 mb-1">
-            <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-amber-100/90 text-amber-900 border border-amber-300/80 flex items-center gap-1 shadow-2xs">
-              <Sparkles className="w-3 h-3 text-amber-600" /> LUXURY REAL ESTATE INTELLIGENCE
+            <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-orange-100/90 text-orange-900 border border-orange-300/80 flex items-center gap-1 shadow-2xs">
+              <Sparkles className="w-3 h-3 text-orange-600" /> LUXURY REAL ESTATE INTELLIGENCE
             </span>
           </div>
           <h1 className="text-xl font-bold tracking-tight text-zinc-950">
@@ -85,13 +85,13 @@ export const CompanyAdminPortal = ({ data = {}, onRefresh }) => {
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2 relative z-10">
-          <Button size="sm" variant="outline" onClick={onRefresh} icon={RefreshCw} className="border-amber-200/70 hover:bg-amber-50/50 hover:border-amber-300">
+          <Button size="sm" variant="outline" onClick={onRefresh} icon={RefreshCw} className="border-orange-200/70 hover:bg-orange-50/50 hover:border-orange-300">
             Refresh
           </Button>
           <Button size="sm" variant="gold" onClick={() => navigate('/customers?action=new')} icon={Plus}>
             New Customer
           </Button>
-          <Button size="sm" variant="outline" onClick={() => navigate('/properties?action=new')} icon={Building2} className="border-amber-200/70 hover:bg-amber-50/50 hover:border-amber-300">
+          <Button size="sm" variant="outline" onClick={() => navigate('/properties?action=new')} icon={Building2} className="border-orange-200/70 hover:bg-orange-50/50 hover:border-orange-300">
             Add Property
           </Button>
         </div>
@@ -100,119 +100,119 @@ export const CompanyAdminPortal = ({ data = {}, onRefresh }) => {
       {/* KPI Cards Grid */}
       <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3">
         {/* Total Customers */}
-        <Card hover onClick={() => navigate('/customers')} className="cursor-pointer border-zinc-200/90 hover:border-amber-300 transition-colors">
+        <Card hover onClick={() => navigate('/customers')} className="cursor-pointer border-zinc-200/90 hover:border-orange-300 transition-colors">
           <CardContent className="p-4 flex items-center justify-between">
             <div>
               <p className="text-xs font-medium text-zinc-500">Total Customers</p>
               <h3 className="text-2xl font-bold text-zinc-950 mt-1">{kpis.totalCustomers}</h3>
-              <p className="text-[11px] text-amber-800/80 font-medium mt-1">Verified contacts</p>
+              <p className="text-[11px] text-orange-800/80 font-medium mt-1">Verified contacts</p>
             </div>
-            <div className="p-2.5 bg-amber-50/70 text-amber-900 rounded-lg border border-amber-200/80">
-              <Users className="w-4 h-4 text-amber-600" />
+            <div className="p-2.5 bg-orange-50/70 text-orange-900 rounded-lg border border-orange-200/80">
+              <Users className="w-4 h-4 text-orange-600" />
             </div>
           </CardContent>
         </Card>
 
         {/* Total Leads */}
-        <Card hover onClick={() => navigate('/leads')} className="cursor-pointer border-zinc-200/90 hover:border-amber-300 transition-colors">
+        <Card hover onClick={() => navigate('/leads')} className="cursor-pointer border-zinc-200/90 hover:border-orange-300 transition-colors">
           <CardContent className="p-4 flex items-center justify-between">
             <div>
               <p className="text-xs font-medium text-zinc-500">Active Leads</p>
               <h3 className="text-2xl font-bold text-zinc-950 mt-1">{kpis.totalLeads}</h3>
-              <p className="text-[11px] text-amber-800/80 font-medium mt-1">
+              <p className="text-[11px] text-orange-800/80 font-medium mt-1">
                 {kpis.newEnquiries} New Enquiries
               </p>
             </div>
-            <div className="p-2.5 bg-amber-50/70 text-amber-900 rounded-lg border border-amber-200/80">
-              <GitBranch className="w-4 h-4 text-amber-600" />
+            <div className="p-2.5 bg-orange-50/70 text-orange-900 rounded-lg border border-orange-200/80">
+              <GitBranch className="w-4 h-4 text-orange-600" />
             </div>
           </CardContent>
         </Card>
 
         {/* Hot / High Intent */}
-        <Card hover onClick={() => navigate('/leads?priority=High')} className="cursor-pointer bg-gradient-to-br from-amber-50/60 via-white to-amber-50/25 border-amber-200/90 hover:border-amber-400 transition-colors shadow-xs">
+        <Card hover onClick={() => navigate('/leads?priority=High')} className="cursor-pointer bg-gradient-to-br from-orange-50/60 via-white to-orange-50/25 border-orange-200/90 hover:border-orange-400 transition-colors shadow-xs">
           <CardContent className="p-4 flex items-center justify-between">
             <div>
-              <p className="text-xs font-bold text-amber-900">Hot & High Intent</p>
+              <p className="text-xs font-bold text-orange-900">Hot & High Intent</p>
               <h3 className="text-2xl font-bold text-zinc-950 mt-1">{kpis.hotLeads}</h3>
-              <p className="text-[11px] text-amber-700 font-semibold mt-1">AI score ≥ 70%</p>
+              <p className="text-[11px] text-orange-700 font-semibold mt-1">AI score ≥ 70%</p>
             </div>
-            <div className="p-2.5 bg-amber-100/80 text-amber-900 rounded-lg border border-amber-300">
-              <Flame className="w-4 h-4 text-amber-600" />
+            <div className="p-2.5 bg-orange-100/80 text-orange-900 rounded-lg border border-orange-300">
+              <Flame className="w-4 h-4 text-orange-600" />
             </div>
           </CardContent>
         </Card>
 
         {/* Available Properties */}
-        <Card hover onClick={() => navigate('/properties')} className="cursor-pointer border-zinc-200/90 hover:border-amber-300 transition-colors">
+        <Card hover onClick={() => navigate('/properties')} className="cursor-pointer border-zinc-200/90 hover:border-orange-300 transition-colors">
           <CardContent className="p-4 flex items-center justify-between">
             <div>
               <p className="text-xs font-medium text-zinc-500">Available Properties</p>
               <h3 className="text-2xl font-bold text-zinc-950 mt-1">{kpis.availableProperties}</h3>
-              <p className="text-[11px] text-amber-800/80 font-medium mt-1">Total {kpis.totalProperties} listings</p>
+              <p className="text-[11px] text-orange-800/80 font-medium mt-1">Total {kpis.totalProperties} listings</p>
             </div>
-            <div className="p-2.5 bg-amber-50/70 text-amber-900 rounded-lg border border-amber-200/80">
-              <Building2 className="w-4 h-4 text-amber-600" />
+            <div className="p-2.5 bg-orange-50/70 text-orange-900 rounded-lg border border-orange-200/80">
+              <Building2 className="w-4 h-4 text-orange-600" />
             </div>
           </CardContent>
         </Card>
 
         {/* Confirmed Bookings */}
-        <Card hover onClick={() => navigate('/bookings')} className="cursor-pointer border-zinc-200/90 hover:border-amber-300 transition-colors">
+        <Card hover onClick={() => navigate('/bookings')} className="cursor-pointer border-zinc-200/90 hover:border-orange-300 transition-colors">
           <CardContent className="p-4 flex items-center justify-between">
             <div>
               <p className="text-xs font-medium text-zinc-500">Confirmed Bookings</p>
               <h3 className="text-2xl font-bold text-zinc-950 mt-1">{kpis.confirmedBookings}</h3>
-              <p className="text-[11px] text-amber-800/80 font-medium mt-1">Conv. Rate: {kpis.conversionRate}</p>
+              <p className="text-[11px] text-orange-800/80 font-medium mt-1">Conv. Rate: {kpis.conversionRate}</p>
             </div>
-            <div className="p-2.5 bg-amber-50/70 text-amber-900 rounded-lg border border-amber-200/80">
-              <CheckCircle2 className="w-4 h-4 text-amber-600" />
+            <div className="p-2.5 bg-orange-50/70 text-orange-900 rounded-lg border border-orange-200/80">
+              <CheckCircle2 className="w-4 h-4 text-orange-600" />
             </div>
           </CardContent>
         </Card>
 
         {/* Revenue Collected with Subtle Golden Card Accent */}
-        <Card hover onClick={() => navigate('/payments')} className="cursor-pointer bg-gradient-to-br from-amber-100/50 via-amber-50/35 to-yellow-50/30 border-amber-300 hover:border-amber-400 transition-all shadow-xs">
+        <Card hover onClick={() => navigate('/payments')} className="cursor-pointer bg-gradient-to-br from-orange-100/50 via-orange-50/35 to-yellow-50/30 border-orange-300 hover:border-orange-400 transition-all shadow-xs">
           <CardContent className="p-4 flex items-center justify-between">
             <div>
-              <p className="text-xs font-bold text-amber-900">Revenue Collected</p>
-              <h3 className="text-xl sm:text-2xl font-black text-amber-950 mt-1">
+              <p className="text-xs font-bold text-orange-900">Revenue Collected</p>
+              <h3 className="text-xl sm:text-2xl font-black text-orange-950 mt-1">
                 ₹{(kpis.totalRevenue / 10000000).toFixed(2)} Cr
               </h3>
-              <p className="text-[11px] text-amber-700/90 font-medium mt-1">Verified advances</p>
+              <p className="text-[11px] text-orange-700/90 font-medium mt-1">Verified advances</p>
             </div>
-            <div className="p-2.5 bg-amber-100 text-amber-900 rounded-lg border border-amber-300 shadow-2xs">
-              <CreditCard className="w-4 h-4 text-amber-700" />
+            <div className="p-2.5 bg-orange-100 text-orange-900 rounded-lg border border-orange-300 shadow-2xs">
+              <CreditCard className="w-4 h-4 text-orange-700" />
             </div>
           </CardContent>
         </Card>
 
         {/* Upcoming Visits */}
-        <Card hover onClick={() => navigate('/appointments')} className="cursor-pointer border-zinc-200/90 hover:border-amber-300 transition-colors">
+        <Card hover onClick={() => navigate('/appointments')} className="cursor-pointer border-zinc-200/90 hover:border-orange-300 transition-colors">
           <CardContent className="p-4 flex items-center justify-between">
             <div>
               <p className="text-xs font-medium text-zinc-500">Upcoming Site Visits</p>
               <h3 className="text-2xl font-bold text-zinc-950 mt-1">{kpis.upcomingVisits}</h3>
-              <p className="text-[11px] text-amber-800/80 font-medium mt-1">Scheduled walkthroughs</p>
+              <p className="text-[11px] text-orange-800/80 font-medium mt-1">Scheduled walkthroughs</p>
             </div>
-            <div className="p-2.5 bg-amber-50/70 text-amber-900 rounded-lg border border-amber-200/80">
-              <CalendarCheck className="w-4 h-4 text-amber-600" />
+            <div className="p-2.5 bg-orange-50/70 text-orange-900 rounded-lg border border-orange-200/80">
+              <CalendarCheck className="w-4 h-4 text-orange-600" />
             </div>
           </CardContent>
         </Card>
 
         {/* WhatsApp Activity */}
-        <Card hover onClick={() => navigate('/whatsapp')} className="cursor-pointer border-zinc-200/90 hover:border-amber-300 transition-colors">
+        <Card hover onClick={() => navigate('/whatsapp')} className="cursor-pointer border-zinc-200/90 hover:border-orange-300 transition-colors">
           <CardContent className="p-4 flex items-center justify-between">
             <div>
               <p className="text-xs font-medium text-zinc-500">WhatsApp Messages</p>
               <h3 className="text-2xl font-bold text-zinc-950 mt-1">{kpis.whatsappSent + kpis.whatsappReceived}</h3>
-              <p className="text-[11px] text-amber-800/80 font-medium mt-1">
+              <p className="text-[11px] text-orange-800/80 font-medium mt-1">
                 {kpis.whatsappSent} sent • {kpis.whatsappReceived} in
               </p>
             </div>
-            <div className="p-2.5 bg-amber-50/70 text-amber-900 rounded-lg border border-amber-200/80">
-              <MessageSquare className="w-4 h-4 text-amber-600" />
+            <div className="p-2.5 bg-orange-50/70 text-orange-900 rounded-lg border border-orange-200/80">
+              <MessageSquare className="w-4 h-4 text-orange-600" />
             </div>
           </CardContent>
         </Card>
@@ -307,17 +307,17 @@ export const CompanyAdminPortal = ({ data = {}, onRefresh }) => {
             title="Latest Customer Inquiries"
             subtitle="Recent real estate leads received via WhatsApp"
             action={
-              <Button size="sm" variant="outline" onClick={() => navigate('/leads')} className="border-amber-200/70 hover:bg-amber-50/50 hover:border-amber-300 text-amber-950 font-medium">
+              <Button size="sm" variant="outline" onClick={() => navigate('/leads')} className="border-orange-200/70 hover:bg-orange-50/50 hover:border-orange-300 text-orange-950 font-medium">
                 View All Leads
               </Button>
             }
           />
-          <div className="divide-y divide-amber-100/60">
+          <div className="divide-y divide-orange-100/60">
             {latestEnquiries.map((enq) => (
               <div
                 key={enq._id}
                 onClick={() => navigate(`/customers/${enq.customerId?._id || ''}`)}
-                className="p-4 hover:bg-amber-50/30 transition cursor-pointer flex items-center justify-between"
+                className="p-4 hover:bg-orange-50/30 transition cursor-pointer flex items-center justify-between"
               >
                 <div>
                   <div className="flex items-center gap-2">
@@ -334,7 +334,7 @@ export const CompanyAdminPortal = ({ data = {}, onRefresh }) => {
                 </div>
                 <div className="text-right">
                   <span className="text-xs font-semibold text-zinc-950 block">{enq.stage}</span>
-                  <span className="text-[10px] text-amber-800/80 font-medium">Score: {enq.score}/100</span>
+                  <span className="text-[10px] text-orange-800/80 font-medium">Score: {enq.score}/100</span>
                 </div>
               </div>
             ))}
@@ -347,17 +347,17 @@ export const CompanyAdminPortal = ({ data = {}, onRefresh }) => {
             title="Upcoming Site Visits"
             subtitle="Confirmed on-site property walkthroughs"
             action={
-              <Button size="sm" variant="outline" onClick={() => navigate('/appointments')} className="border-amber-200/70 hover:bg-amber-50/50 hover:border-amber-300 text-amber-950 font-medium">
+              <Button size="sm" variant="outline" onClick={() => navigate('/appointments')} className="border-orange-200/70 hover:bg-orange-50/50 hover:border-orange-300 text-orange-950 font-medium">
                 Calendar View
               </Button>
             }
           />
-          <div className="divide-y divide-amber-100/60">
+          <div className="divide-y divide-orange-100/60">
             {upcomingAppointments.map((app) => (
               <div
                 key={app._id}
                 onClick={() => navigate('/appointments')}
-                className="p-4 hover:bg-amber-50/30 transition cursor-pointer flex items-center justify-between"
+                className="p-4 hover:bg-orange-50/30 transition cursor-pointer flex items-center justify-between"
               >
                 <div>
                   <span className="font-bold text-xs text-zinc-950 block">

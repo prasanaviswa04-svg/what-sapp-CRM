@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Menu, Search, Bell, Sparkles, Building, Shield, LogOut, ChevronDown } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
@@ -9,12 +9,12 @@ export const Navbar = ({ onOpenMobile, onOpenSimulator, onOpenSearch, onOpenNoti
   const [userDropdown, setUserDropdown] = useState(false);
 
   return (
-    <header className="h-14 bg-white/95 backdrop-blur-xs border-b border-amber-200/60 sticky top-0 z-20 px-4 lg:px-6 flex items-center justify-between relative shadow-2xs">
+    <header className="h-14 bg-white/95 backdrop-blur-xs border-b border-orange-200/60 sticky top-0 z-20 px-4 lg:px-6 flex items-center justify-between relative shadow-2xs">
       {/* Left: Mobile Toggle, App Name & Global Search */}
       <div className="flex items-center gap-2.5 sm:gap-3.5">
         <button
           onClick={onOpenMobile}
-          className="lg:hidden p-1.5 rounded-md text-zinc-600 hover:text-amber-950 hover:bg-amber-50/60 transition"
+          className="lg:hidden p-1.5 rounded-md text-zinc-600 hover:text-orange-950 hover:bg-orange-50/60 transition"
           aria-label="Open Navigation Menu"
         >
           <Menu className="w-5 h-5" />
@@ -37,11 +37,11 @@ export const Navbar = ({ onOpenMobile, onOpenSimulator, onOpenSearch, onOpenNoti
         {/* Global Search trigger */}
         <button
           onClick={onOpenSearch}
-          className="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-lg border border-amber-200/60 bg-amber-50/20 hover:bg-amber-50/50 hover:border-amber-300 text-zinc-600 text-xs transition w-52 lg:w-60 group ml-1"
+          className="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-lg border border-orange-200/60 bg-orange-50/20 hover:bg-orange-50/50 hover:border-orange-300 text-zinc-600 text-xs transition w-52 lg:w-60 group ml-1"
         >
-          <Search className="w-3.5 h-3.5 text-zinc-400 group-hover:text-amber-700 transition" />
+          <Search className="w-3.5 h-3.5 text-zinc-400 group-hover:text-orange-700 transition" />
           <span className="flex-1 text-left tracking-tight">Search CRM...</span>
-          <kbd className="text-[10px] bg-white border border-amber-200 px-1.5 py-0.2 rounded text-zinc-400 font-mono">
+          <kbd className="text-[10px] bg-white border border-orange-200 px-1.5 py-0.2 rounded text-zinc-400 font-mono">
             ⌘K
           </kbd>
         </button>
@@ -55,7 +55,7 @@ export const Navbar = ({ onOpenMobile, onOpenSimulator, onOpenSearch, onOpenNoti
           size="sm"
           variant="outline"
           icon={Sparkles}
-          className="hidden sm:inline-flex bg-amber-50/40 border-amber-200/80 text-amber-900 hover:bg-amber-100/60"
+          className="hidden sm:inline-flex bg-orange-50/40 border-orange-200/80 text-orange-900 hover:bg-orange-100/60"
         >
           WhatsApp Simulator
         </Button>

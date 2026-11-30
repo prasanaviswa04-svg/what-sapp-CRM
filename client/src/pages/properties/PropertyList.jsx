@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import api from '../../services/api';
 import { Card, CardContent } from '../../components/common/Card';
@@ -183,11 +183,11 @@ export const PropertyList = () => {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-amber-200/60 pb-5">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-orange-200/60 pb-5">
         <div>
           <div className="flex items-center gap-1.5 mb-1">
-            <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-amber-100/90 text-amber-900 border border-amber-300/80 inline-flex items-center gap-1 shadow-2xs">
-              <Sparkles className="w-3 h-3 text-amber-600" /> EXCLUSIVE PROPERTY CATALOG
+            <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-orange-100/90 text-orange-900 border border-orange-300/80 inline-flex items-center gap-1 shadow-2xs">
+              <Sparkles className="w-3 h-3 text-orange-600" /> EXCLUSIVE PROPERTY CATALOG
             </span>
           </div>
           <h1 className="text-2xl font-bold text-zinc-950 tracking-tight">Verified Property Inventory</h1>
@@ -203,7 +203,7 @@ export const PropertyList = () => {
       </div>
 
       {/* Category Tabs & Filter */}
-      <div className="flex items-center gap-2 overflow-x-auto pb-2 border-b border-amber-200/60">
+      <div className="flex items-center gap-2 overflow-x-auto pb-2 border-b border-orange-200/60">
         {categories.map((cat) => (
           <button
             key={cat}
@@ -211,7 +211,7 @@ export const PropertyList = () => {
             className={`px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition-all ${
               categoryFilter === cat
                 ? 'bg-gradient-to-r from-[#ffbe76] via-[#ff9e43] to-[#f58428] text-zinc-950 font-bold shadow-xs border border-[#ff9e43]'
-                : 'bg-white text-zinc-600 hover:bg-amber-50/50 hover:text-amber-950 border border-zinc-200'
+                : 'bg-white text-zinc-600 hover:bg-orange-50/50 hover:text-orange-950 border border-zinc-200'
             }`}
           >
             {cat}
@@ -289,7 +289,7 @@ export const PropertyList = () => {
                     className="w-full h-full object-cover group-hover:scale-105 transition-all duration-300"
                   />
                   <div className="absolute top-3 left-3">
-                    <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-white/95 text-amber-950 border border-amber-300 shadow-xs">
+                    <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-white/95 text-orange-950 border border-orange-300 shadow-xs">
                       {prop.propertyCode}
                     </span>
                   </div>
@@ -339,7 +339,7 @@ export const PropertyList = () => {
               <div className="p-4 pt-3 bg-zinc-50 border-t border-zinc-200 flex items-center justify-between gap-2">
                 <div>
                   <div className="text-[10px] text-zinc-500 uppercase tracking-wider font-semibold">Total Price</div>
-                  <div className="text-base font-extrabold text-amber-950">
+                  <div className="text-base font-extrabold text-orange-950">
                     ₹{(prop.totalPrice / 10000000).toFixed(2)} Cr
                   </div>
                 </div>

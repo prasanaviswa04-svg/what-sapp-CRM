@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import api from '../../services/api';
 import { Card, CardHeader } from '../../components/common/Card';
 import { Badge } from '../../components/common/Badge';
@@ -75,11 +75,11 @@ export const TeamManagement = () => {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-amber-200/60 pb-5">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-orange-200/60 pb-5">
         <div>
           <div className="flex items-center gap-1.5 mb-1">
-            <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-amber-100/90 text-amber-900 border border-amber-300/80 inline-flex items-center gap-1 shadow-2xs">
-              <Users className="w-3 h-3 text-amber-600" /> AGENCY DIRECTORY & PERMISSIONS
+            <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-orange-100/90 text-orange-900 border border-orange-300/80 inline-flex items-center gap-1 shadow-2xs">
+              <Users className="w-3 h-3 text-orange-600" /> AGENCY DIRECTORY & PERMISSIONS
             </span>
           </div>
           <h1 className="text-2xl font-bold text-zinc-950 tracking-tight">Team & Broker Management</h1>
@@ -106,7 +106,7 @@ export const TeamManagement = () => {
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs">
-              <thead className="bg-amber-50/50 text-amber-950 uppercase tracking-wider font-semibold border-b border-amber-200/80">
+              <thead className="bg-orange-50/50 text-orange-950 uppercase tracking-wider font-semibold border-b border-orange-200/80">
                 <tr>
                   <th className="py-3 px-4">Member Name & Email</th>
                   <th className="py-3 px-4">Role</th>
@@ -119,7 +119,7 @@ export const TeamManagement = () => {
               </thead>
               <tbody className="divide-y divide-zinc-200">
                 {team.map((member) => (
-                  <tr key={member._id} className="hover:bg-amber-50/30 transition">
+                  <tr key={member._id} className="hover:bg-orange-50/30 transition">
                     <td className="py-3.5 px-4">
                       <div className="flex items-center gap-2.5">
                         <div className="w-8 h-8 rounded-full bg-[#ffedd5] text-[#7c2d12] border border-[#ff9e43] font-bold flex items-center justify-center text-xs shadow-2xs">

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import api from '../../services/api';
 import { Button } from '../../components/common/Button';
@@ -215,7 +215,7 @@ export const RequirementSubmissionForm = () => {
             </div>
             <div className="flex justify-between items-center py-1 border-b border-zinc-200">
               <span className="text-zinc-500 font-medium">Initial Status:</span>
-              <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 text-amber-700 border border-amber-200">
+              <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-orange-50 text-orange-700 border border-orange-200">
                 {submittedResult.status}
               </span>
             </div>
@@ -234,11 +234,11 @@ export const RequirementSubmissionForm = () => {
           </div>
 
           {submittedResult.duplicateDetection?.isDuplicate && (
-            <div className="p-3 bg-amber-50 rounded-xl border border-amber-200 text-left flex items-start gap-2.5 text-xs text-amber-800">
-              <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
+            <div className="p-3 bg-orange-50 rounded-xl border border-orange-200 text-left flex items-start gap-2.5 text-xs text-orange-800">
+              <AlertTriangle className="w-4 h-4 text-orange-600 shrink-0 mt-0.5" />
               <div>
                 <p className="font-bold">Duplicate Verification Flag</p>
-                <p className="text-[11px] text-amber-700 mt-0.5">
+                <p className="text-[11px] text-orange-700 mt-0.5">
                   {submittedResult.duplicateDetection.flaggedReason} (Flagged for internal team inspection).
                 </p>
               </div>

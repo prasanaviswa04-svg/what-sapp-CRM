@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+﻿import React, { useState, useEffect, useRef } from 'react';
 import api from '../../services/api';
 import { useAuth } from '../../context/AuthContext';
 import { Card, CardHeader, CardContent } from '../../components/common/Card';
@@ -326,7 +326,7 @@ export const Settings = () => {
       <div className="border-b border-zinc-200 pb-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2 mb-1">
-            <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-100/90 text-amber-950 border border-amber-300/80">
+            <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-orange-100/90 text-orange-950 border border-orange-300/80">
               SYSTEM PREFERENCES & ACCOUNT
             </span>
           </div>
@@ -348,8 +348,8 @@ export const Settings = () => {
           onClick={() => setActiveTab('profile')}
           className={`flex items-center gap-2 px-4 py-2.5 text-xs font-semibold border-b-2 transition whitespace-nowrap ${
             activeTab === 'profile'
-              ? 'border-[#ff9e43] text-amber-950 bg-amber-50/60 font-bold'
-              : 'border-transparent text-zinc-500 hover:text-zinc-800 hover:border-amber-200'
+              ? 'border-[#ff9e43] text-orange-950 bg-orange-50/60 font-bold'
+              : 'border-transparent text-zinc-500 hover:text-zinc-800 hover:border-orange-200'
           }`}
         >
           <User className="w-4 h-4" />
@@ -360,8 +360,8 @@ export const Settings = () => {
           onClick={() => setActiveTab('company')}
           className={`flex items-center gap-2 px-4 py-2.5 text-xs font-semibold border-b-2 transition whitespace-nowrap ${
             activeTab === 'company'
-              ? 'border-[#ff9e43] text-amber-950 bg-amber-50/60 font-bold'
-              : 'border-transparent text-zinc-500 hover:text-zinc-800 hover:border-amber-200'
+              ? 'border-[#ff9e43] text-orange-950 bg-orange-50/60 font-bold'
+              : 'border-transparent text-zinc-500 hover:text-zinc-800 hover:border-orange-200'
           }`}
         >
           <Building className="w-4 h-4" />
@@ -372,8 +372,8 @@ export const Settings = () => {
           onClick={() => setActiveTab('security')}
           className={`flex items-center gap-2 px-4 py-2.5 text-xs font-semibold border-b-2 transition whitespace-nowrap ${
             activeTab === 'security'
-              ? 'border-[#ff9e43] text-amber-950 bg-amber-50/60 font-bold'
-              : 'border-transparent text-zinc-500 hover:text-zinc-800 hover:border-amber-200'
+              ? 'border-[#ff9e43] text-orange-950 bg-orange-50/60 font-bold'
+              : 'border-transparent text-zinc-500 hover:text-zinc-800 hover:border-orange-200'
           }`}
         >
           <Key className="w-4 h-4" />

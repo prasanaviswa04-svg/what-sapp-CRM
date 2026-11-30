@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { Outlet } from 'react-router-dom';
 import { Sidebar } from './Sidebar';
 import { Navbar } from './Navbar';
@@ -27,7 +27,7 @@ export const AppLayout = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-amber-50/25 via-zinc-50 to-zinc-50 flex relative">
+    <div className="min-h-screen bg-gradient-to-b from-orange-50/25 via-zinc-50 to-zinc-50 flex relative">
       {/* Sidebar Navigation */}
       <Sidebar
         isCollapsed={isCollapsed}

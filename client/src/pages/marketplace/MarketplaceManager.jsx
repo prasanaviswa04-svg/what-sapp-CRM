@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import api from '../../services/api';
 import { Card } from '../../components/common/Card';
@@ -204,11 +204,11 @@ export const MarketplaceManager = () => {
   return (
     <div className="space-y-5">
       {/* Page Title & Refresh */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-amber-200/60 pb-5">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-orange-200/60 pb-5">
         <div>
           <div className="flex items-center gap-1.5 mb-1">
-            <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-amber-100/90 text-amber-900 border border-amber-300/80 inline-flex items-center gap-1 shadow-2xs">
-              <Sparkles className="w-3 h-3 text-amber-600" /> BROKER & OWNER PORTAL INTAKE
+            <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-orange-100/90 text-orange-900 border border-orange-300/80 inline-flex items-center gap-1 shadow-2xs">
+              <Sparkles className="w-3 h-3 text-orange-600" /> BROKER & OWNER PORTAL INTAKE
             </span>
           </div>
           <h1 className="text-xl sm:text-2xl font-bold text-zinc-950 tracking-tight">
@@ -225,7 +225,7 @@ export const MarketplaceManager = () => {
             size="sm"
             onClick={fetchData}
             disabled={loading}
-            className="text-xs border-amber-200/70 hover:bg-amber-50/50 hover:border-amber-300 text-amber-950"
+            className="text-xs border-orange-200/70 hover:bg-orange-50/50 hover:border-orange-300 text-orange-950"
           >
             <RefreshCw className={`w-3.5 h-3.5 mr-1 ${loading ? 'animate-spin' : ''}`} />
             Refresh
@@ -244,7 +244,7 @@ export const MarketplaceManager = () => {
 
       {/* 3 Simple KPI Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-        <Card className="p-4 bg-white border-zinc-200/90 hover:border-amber-300">
+        <Card className="p-4 bg-white border-zinc-200/90 hover:border-orange-300">
           <span className="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider block">
             Total Submissions
           </span>
@@ -254,14 +254,14 @@ export const MarketplaceManager = () => {
           <span className="text-[10px] text-zinc-400 mt-0.5 block">All received listings</span>
         </Card>
 
-        <Card className="p-4 bg-gradient-to-br from-amber-50/60 via-white to-amber-50/25 border-amber-200/90 hover:border-amber-400 shadow-xs">
-          <span className="text-[11px] font-bold text-amber-900 uppercase tracking-wider block">
+        <Card className="p-4 bg-gradient-to-br from-orange-50/60 via-white to-orange-50/25 border-orange-200/90 hover:border-orange-400 shadow-xs">
+          <span className="text-[11px] font-bold text-orange-900 uppercase tracking-wider block">
             Pending Review
           </span>
-          <p className="text-2xl font-black text-amber-950 mt-1">
+          <p className="text-2xl font-black text-orange-950 mt-1">
             {stats.pending}
           </p>
-          <span className="text-[10px] text-amber-800/80 mt-0.5 block font-medium">Waiting for your approval</span>
+          <span className="text-[10px] text-orange-800/80 mt-0.5 block font-medium">Waiting for your approval</span>
         </Card>
 
         <Card className="p-4 bg-emerald-50/60 border-emerald-200 hover:border-emerald-300">
@@ -381,7 +381,7 @@ export const MarketplaceManager = () => {
                             ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
                             : sub.status === 'Rejected'
                             ? 'bg-rose-50 text-rose-700 border-rose-200'
-                            : 'bg-amber-50 text-amber-700 border-amber-200'
+                            : 'bg-orange-50 text-orange-700 border-orange-200'
                         }`}
                       >
                         {sub.status}

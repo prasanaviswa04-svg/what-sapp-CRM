@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { NavLink } from 'react-router-dom';
 import {
   LayoutDashboard,
@@ -84,9 +84,9 @@ export const Sidebar = ({ isCollapsed, setIsCollapsed, isMobileOpen, setIsMobile
   const navigationItems = getNavigationItems();
 
   const sidebarContent = (
-    <div className="flex flex-col h-full bg-white text-zinc-600 border-r border-amber-200/60 select-none">
+    <div className="flex flex-col h-full bg-white text-zinc-600 border-r border-orange-200/60 select-none">
       {/* Brand Header */}
-      <div className="h-14 flex items-center justify-between px-4 border-b border-amber-200/60 bg-white">
+      <div className="h-14 flex items-center justify-between px-4 border-b border-orange-200/60 bg-white">
         <div className="flex items-center gap-2.5 overflow-hidden">
           <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#ffbe76] via-[#ff9e43] to-[#f58428] text-zinc-950 font-bold flex items-center justify-center flex-shrink-0 shadow-xs">
             <Building2 className="w-4 h-4 text-zinc-950 stroke-[2.2]" />
@@ -112,12 +112,12 @@ export const Sidebar = ({ isCollapsed, setIsCollapsed, isMobileOpen, setIsMobile
       {/* Active Role Pill */}
       {!isCollapsed && (
         <div className="px-3 pt-2.5 pb-1">
-          <div className="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-amber-50/50 border border-amber-200/80 text-xs">
+          <div className="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-orange-50/50 border border-orange-200/80 text-xs">
             <div className="flex items-center gap-1.5 truncate">
-              <Shield className="w-3.5 h-3.5 text-amber-600 flex-shrink-0" />
+              <Shield className="w-3.5 h-3.5 text-orange-600 flex-shrink-0" />
               <span className="font-semibold text-zinc-900 truncate text-[11px]">{role}</span>
             </div>
-            <span className="text-[9px] px-1.5 py-0.2 rounded bg-amber-100/90 text-amber-900 font-mono font-bold border border-amber-300/70">Portal</span>
+            <span className="text-[9px] px-1.5 py-0.2 rounded bg-orange-100/90 text-orange-900 font-mono font-bold border border-orange-300/70">Portal</span>
           </div>
         </div>
       )}
@@ -134,8 +134,8 @@ export const Sidebar = ({ isCollapsed, setIsCollapsed, isMobileOpen, setIsMobile
               className={({ isActive }) =>
                 `flex items-center gap-2.5 px-2.5 py-2 rounded-lg text-xs font-medium transition-all group relative tracking-tight ${
                   isActive
-                    ? 'bg-gradient-to-r from-amber-50/90 to-amber-50/30 text-amber-950 font-semibold border border-amber-200/90 border-l-[3.5px] border-l-[#ff9e43] shadow-2xs'
-                    : 'text-zinc-600 hover:text-amber-950 hover:bg-amber-50/30'
+                    ? 'bg-gradient-to-r from-orange-50/90 to-orange-50/30 text-orange-950 font-semibold border border-orange-200/90 border-l-[3.5px] border-l-[#ff9e43] shadow-2xs'
+                    : 'text-zinc-600 hover:text-orange-950 hover:bg-orange-50/30'
                 }`
               }
               title={isCollapsed ? item.name : undefined}
@@ -144,13 +144,13 @@ export const Sidebar = ({ isCollapsed, setIsCollapsed, isMobileOpen, setIsMobile
                 <>
                   <Icon
                     className={`w-4 h-4 flex-shrink-0 transition-transform ${
-                      isActive ? 'text-amber-600' : 'text-zinc-500 group-hover:text-amber-600'
+                      isActive ? 'text-orange-600' : 'text-zinc-500 group-hover:text-orange-600'
                     }`}
                   />
                   {!isCollapsed && <span className="truncate flex-1">{item.name}</span>}
                   {!isCollapsed && item.badge && (
                     <span
-                      className="text-[9px] font-mono font-bold px-1.5 py-0.2 rounded bg-amber-100/80 text-amber-900 border border-amber-300/80"
+                      className="text-[9px] font-mono font-bold px-1.5 py-0.2 rounded bg-orange-100/80 text-orange-900 border border-orange-300/80"
                     >
                       {item.badge}
                     </span>
@@ -164,8 +164,8 @@ export const Sidebar = ({ isCollapsed, setIsCollapsed, isMobileOpen, setIsMobile
 
       {/* Footer / Status */}
       {!isCollapsed && (
-        <div className="p-3 border-t border-amber-200/60 bg-white">
-          <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-md bg-amber-50/40 border border-amber-200/60 text-[11px] text-amber-900 font-medium">
+        <div className="p-3 border-t border-orange-200/60 bg-white">
+          <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-md bg-orange-50/40 border border-orange-200/60 text-[11px] text-orange-900 font-medium">
             <span className="w-1.5 h-1.5 rounded-full bg-[#ff9e43] animate-pulse" />
             <span className="truncate tracking-tight">Meta WhatsApp API Active</span>
           </div>

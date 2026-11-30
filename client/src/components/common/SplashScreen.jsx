@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useRef, useMemo } from 'react';
+﻿import React, { useEffect, useState, useRef, useMemo } from 'react';
 import { useLottie } from 'lottie-react';
 import lottieLoaderData from '../../assets/lottie-loader-bw.json';
 
@@ -214,7 +214,7 @@ export const SplashScreen = ({ onFinish }) => {
       {/* Center: Safe Lottie Geometric Loader & Brand Typewriter with Light Golden Accents */}
       <div className="my-auto flex flex-col items-center justify-center text-center relative">
         {/* Subtle Warm Light Golden Radial Aura */}
-        <div className="absolute w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-amber-100/40 blur-3xl pointer-events-none -z-10" />
+        <div className="absolute w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-orange-100/40 blur-3xl pointer-events-none -z-10" />
 
         {/* Black & White Lottie Geometric Orbiting Loader with Safe Error Boundary */}
         <div className="w-40 h-40 sm:w-52 sm:h-52 flex items-center justify-center mb-3">
@@ -238,7 +238,7 @@ export const SplashScreen = ({ onFinish }) => {
 
         {/* Minimalist Subtitle */}
         <p
-          className={`text-xs sm:text-sm font-mono tracking-[0.28em] uppercase text-amber-800/80 font-medium mt-3 transition-opacity duration-500 ${
+          className={`text-xs sm:text-sm font-mono tracking-[0.28em] uppercase text-orange-800/80 font-medium mt-3 transition-opacity duration-500 ${
             showTagline ? 'opacity-100' : 'opacity-0'
           }`}
         >
@@ -249,12 +249,12 @@ export const SplashScreen = ({ onFinish }) => {
       {/* Bottom: Minimalist Number Count & Hairline Progress Track */}
       <div className="flex flex-col items-center pb-4">
         {/* Monospaced Percentage Count with Light Orange Warmth */}
-        <span className="font-mono text-sm sm:text-base tracking-[0.25em] text-amber-700/90 font-semibold">
+        <span className="font-mono text-sm sm:text-base tracking-[0.25em] text-orange-700/90 font-semibold">
           {String(count).padStart(2, '0')}%
         </span>
 
         {/* Ultra-Thin Hairline Progress Track with Light Orange Fill */}
-        <div className="w-36 sm:w-44 h-[2.5px] bg-amber-100/60 rounded-full overflow-hidden mt-3 shadow-inner">
+        <div className="w-36 sm:w-44 h-[2.5px] bg-orange-100/60 rounded-full overflow-hidden mt-3 shadow-inner">
           <div
             className="h-full bg-gradient-to-r from-[#ffbe76] via-[#ff9e43] to-[#f58428] rounded-full transition-all duration-75 ease-out shadow-[0_0_10px_rgba(255,158,67,0.5)]"
             style={{ width: `${count}%` }}

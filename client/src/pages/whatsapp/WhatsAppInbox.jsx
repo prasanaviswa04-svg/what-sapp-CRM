@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { QRCodeSVG } from 'qrcode.react';
 import api from '../../services/api';
 import { Card } from '../../components/common/Card';
@@ -385,12 +385,12 @@ export const WhatsAppInbox = () => {
               className={`px-2.5 py-0.5 rounded-full text-[11px] font-bold border flex items-center gap-1.5 ${
                 isConnected
                   ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
-                  : 'bg-amber-50 text-amber-700 border-amber-200'
+                  : 'bg-orange-50 text-orange-700 border-orange-200'
               }`}
             >
               <span
                 className={`w-2 h-2 rounded-full ${
-                  isConnected ? 'bg-emerald-500 animate-pulse' : 'bg-amber-500'
+                  isConnected ? 'bg-emerald-500 animate-pulse' : 'bg-orange-500'
                 }`}
               />
               {isConnected ? 'WhatsApp Connected' : 'Ready to Connect'}

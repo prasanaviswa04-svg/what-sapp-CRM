@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 
 export const Button = ({
   children,
@@ -23,8 +23,8 @@ export const Button = ({
     gold: 'bg-gradient-to-r from-[#ffbe76] via-[#ff9e43] to-[#f58428] hover:from-[#ff9e43] hover:to-[#e07018] text-zinc-950 font-bold shadow-xs border border-[#ff9e43] active:scale-[0.99]',
     goldOutline: 'border border-[#ff9e43] bg-[#fff7ed] hover:bg-[#ffedd5] text-[#7c2d12] shadow-2xs font-semibold',
     secondary: 'bg-zinc-800 hover:bg-zinc-700 text-white shadow-2xs',
-    outline: 'border border-zinc-200 hover:border-amber-300 bg-white hover:bg-amber-50/30 text-zinc-900 shadow-2xs',
-    ghost: 'text-zinc-600 hover:text-amber-950 hover:bg-amber-50/40',
+    outline: 'border border-zinc-200 hover:border-orange-300 bg-white hover:bg-orange-50/30 text-zinc-900 shadow-2xs',
+    ghost: 'text-zinc-600 hover:text-orange-950 hover:bg-orange-50/40',
     danger: 'bg-zinc-900 hover:bg-zinc-800 text-white border border-zinc-800',
     white: 'bg-white hover:bg-zinc-100 text-zinc-950 border border-zinc-200 shadow-2xs',
   };
